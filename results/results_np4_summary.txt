@@ -1,0 +1,32 @@
+IPMPI Trace Analysis Summary
+=======================================================
+Trace directory : traces\np4
+Number of ranks : 4
+Platform        : Azure B2as_v2 x2, Ethernet, UAE North
+No oversubscription — 1 rank per vCPU guaranteed
+
+P2P COMMUNICATION
+-----------------------------------
+  Total P2P calls   : 42192
+  Mean msg size     : 653.1 bytes
+  Median msg size   : 128.0 bytes
+  Mean latency      : 5.13 µs
+  Median latency    : 0.00 µs
+  Max latency       : 1065.0 µs
+
+  Per-rank breakdown:
+    Rank 0: 10548 calls | mean size=653B | mean lat=5.68µs
+    Rank 1: 10548 calls | mean size=653B | mean lat=5.11µs
+    Rank 2: 10548 calls | mean size=653B | mean lat=5.26µs
+    Rank 3: 10548 calls | mean size=653B | mean lat=4.47µs
+
+COLLECTIVE COMMUNICATION
+-----------------------------------
+  Total coll calls  : 23316
+  Mean latency      : 60.34 µs
+  Median latency    : 0.00 µs
+  Max latency       : 7425.0 µs
+
+  Breakdown by type:
+    MPI_Wait            : 21096 calls | mean lat=45.95µs
+    MPI_Allreduce       :  2220 calls | mean lat=197.16µs
